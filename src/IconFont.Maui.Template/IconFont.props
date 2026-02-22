@@ -1,0 +1,22 @@
+<Project>
+  <PropertyGroup>
+    <IconFontFile>FluentSystemIcons-Regular.ttf</IconFontFile>
+    <IconFontAlias>FluentIconsRegular</IconFontAlias>
+    <IconFontClass>FluentIconsRegular</IconFontClass>
+    <IconFontNamespace>IconFontTemplate</IconFontNamespace>
+  </PropertyGroup>
+
+  <!-- Multi-font support: define one or more IconFontDefinition items. -->
+  <ItemGroup>
+    <IconFontDefinition Include="Resources/Fonts/FluentSystemIcons-Regular.ttf">
+      <FontAlias>FluentIconsRegular</FontAlias>
+      <FontClass>FluentIconsRegular</FontClass>
+      <FontNamespace>IconFontTemplate</FontNamespace>
+    </IconFontDefinition>
+    <IconFontDefinition Include="Resources/Fonts/FluentSystemIcons-Filled.ttf">
+      <FontAlias>FluentIconsFilled</FontAlias>
+      <FontClass>FluentIconsFilled</FontClass>
+      <FontNamespace>IconFontTemplate</FontNamespace>
+    </IconFontDefinition>
+  </ItemGroup>
+</Project>
