@@ -28,12 +28,12 @@ jobs:
       - name: Install MAUI workload
         run: dotnet workload install maui
       - name: Restore
-        run: dotnet restore src/IconFont.Maui.Template/IconFont.Maui.Template.csproj
+        run: dotnet restore src/IconFont.Maui.TablerIcons/IconFont.Maui.TablerIcons.csproj
       - name: Pack
         run: |
           VERSION=${{ inputs.version != '' && inputs.version || github.ref_name }}
           VERSION=${VERSION#v}
-          dotnet pack src/IconFont.Maui.Template/IconFont.Maui.Template.csproj -c Release -p:Version=$VERSION -o artifacts
+          dotnet pack src/IconFont.Maui.TablerIcons/IconFont.Maui.TablerIcons.csproj -c Release -p:Version=$VERSION -o artifacts
       - name: Upload artifacts
         uses: actions/upload-artifact@v4
         with:

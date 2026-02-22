@@ -1,0 +1,32 @@
+<Project>
+  <PropertyGroup>
+    <IconFontFile>tabler-icons.ttf</IconFontFile>
+    <IconFontAlias>TablerIcons</IconFontAlias>
+    <IconFontClass>TablerIconsRegular</IconFontClass>
+    <IconFontNamespace>IconFont.Maui.TablerIcons</IconFontNamespace>
+  </PropertyGroup>
+
+  <!-- Multi-font support: define one or more IconFontDefinition items. -->
+  <ItemGroup>
+    <IconFontDefinition Include="Resources/Fonts/tabler-icons.ttf">
+      <FontAlias>TablerIcons</FontAlias>
+      <FontClass>TablerIconsRegular</FontClass>
+      <FontNamespace>IconFont.Maui.TablerIcons</FontNamespace>
+    </IconFontDefinition>
+    <IconFontDefinition Include="Resources/Fonts/tabler-icons-filled.ttf">
+      <FontAlias>TablerIconsFilled</FontAlias>
+      <FontClass>TablerIconsFilled</FontClass>
+      <FontNamespace>IconFont.Maui.TablerIcons</FontNamespace>
+    </IconFontDefinition>
+    <IconFontDefinition Include="Resources/Fonts/tabler-icons-300.ttf">
+      <FontAlias>TablerIconsLight</FontAlias>
+      <FontClass>TablerIconsLight</FontClass>
+      <FontNamespace>IconFont.Maui.TablerIcons</FontNamespace>
+    </IconFontDefinition>
+    <IconFontDefinition Include="Resources/Fonts/tabler-icons-200.ttf">
+      <FontAlias>TablerIconsThin</FontAlias>
+      <FontClass>TablerIconsThin</FontClass>
+      <FontNamespace>IconFont.Maui.TablerIcons</FontNamespace>
+    </IconFontDefinition>
+  </ItemGroup>
+</Project>

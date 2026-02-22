@@ -1,0 +1,35 @@
+<Project>
+  <Import Project="$(MSBuildThisFileDirectory)IconFont.props" Condition="Exists('$(MSBuildThisFileDirectory)IconFont.props')" />
+
+  <!-- Clear source-relative paths and redefine with package-relative paths -->
+  <ItemGroup>
+    <IconFontDefinition Remove="@(IconFontDefinition)" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <IconFontDefinition Include="$(MSBuildThisFileDirectory)Fonts/tabler-icons.ttf">
+      <FontAlias>TablerIcons</FontAlias>
+      <FontClass>TablerIconsRegular</FontClass>
+      <FontNamespace>IconFont.Maui.TablerIcons</FontNamespace>
+    </IconFontDefinition>
+    <IconFontDefinition Include="$(MSBuildThisFileDirectory)Fonts/tabler-icons-filled.ttf">
+      <FontAlias>TablerIconsFilled</FontAlias>
+      <FontClass>TablerIconsFilled</FontClass>
+      <FontNamespace>IconFont.Maui.TablerIcons</FontNamespace>
+    </IconFontDefinition>
+    <IconFontDefinition Include="$(MSBuildThisFileDirectory)Fonts/tabler-icons-300.ttf">
+      <FontAlias>TablerIconsLight</FontAlias>
+      <FontClass>TablerIconsLight</FontClass>
+      <FontNamespace>IconFont.Maui.TablerIcons</FontNamespace>
+    </IconFontDefinition>
+    <IconFontDefinition Include="$(MSBuildThisFileDirectory)Fonts/tabler-icons-200.ttf">
+      <FontAlias>TablerIconsThin</FontAlias>
+      <FontClass>TablerIconsThin</FontClass>
+      <FontNamespace>IconFont.Maui.TablerIcons</FontNamespace>
+    </IconFontDefinition>
+  </ItemGroup>
+
+  <ItemGroup>
+    <MauiFont Include="@(IconFontDefinition)" Alias="%(IconFontDefinition.FontAlias)" />
+  </ItemGroup>
+</Project>

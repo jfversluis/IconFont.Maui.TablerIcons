@@ -19,8 +19,8 @@ jobs:
       - name: Install MAUI workload
         run: dotnet workload install maui
       - name: Restore
-        run: dotnet restore IconFont.Maui.Template.sln
+        run: dotnet restore IconFont.Maui.TablerIcons.sln
       - name: Build library iOS
-        run: dotnet build src/IconFont.Maui.Template/IconFont.Maui.Template.csproj -f net10.0-ios -r iossimulator-arm64 -v minimal
+        run: dotnet build src/IconFont.Maui.TablerIcons/IconFont.Maui.TablerIcons.csproj -f net10.0-ios -r iossimulator-arm64 -v minimal
       - name: Test Integration
-        run: dotnet test tests/IconFont.Maui.Template.IntegrationTests/IconFont.Maui.Template.IntegrationTests.csproj -v minimal
+        run: dotnet test tests/IconFont.Maui.TablerIcons.IntegrationTests/IconFont.Maui.TablerIcons.IntegrationTests.csproj -v minimal

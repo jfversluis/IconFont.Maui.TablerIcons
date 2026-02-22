@@ -1,16 +1,16 @@
 # Notices
 
-This project redistributes the Fluent UI System Icons Regular font file:
+This project redistributes the Tabler Icons font files:
 
-- **Name:** Fluent System Icons
-- **Author:** Microsoft Corporation
-- **Source:** https://github.com/microsoft/fluentui-system-icons
+- **Name:** Tabler Icons
+- **Author:** Paweł Kuna
+- **Source:** https://github.com/tabler/tabler-icons
 - **License:** MIT License (see below)
 
 ```
 MIT License
 
-Copyright (c) 2020 Microsoft Corporation
+Copyright (c) 2020-2024 Paweł Kuna
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -31,4 +31,4 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-> This project is not affiliated with or endorsed by Microsoft. Trademarks and brand names remain the property of their respective owners.
+> This project is not affiliated with or endorsed by Tabler. Trademarks and brand names remain the property of their respective owners.
