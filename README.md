@@ -17,7 +17,7 @@ It registers the fonts across supported targets when you call `UseTablerIcons()`
 - ⚙️ **One-line setup**: call `builder.UseTablerIcons()` to register all fonts, or per-font helpers like `UseTablerIconsRegular()`, `UseTablerIconsFilled()`, etc.
 - 🔤 **Strongly-typed glyphs** via flat classes: `TablerIconsRegular.Home`, `TablerIconsFilled.Heart`, etc.
 - 🧰 **Helper APIs**: `TablerIcons.Create()` for `FontImageSource`
-- 📱 **Supported targets**: Android, iOS, Mac Catalyst, Windows
+- 📱 **Supported targets**: Android, iOS, Mac Catalyst, Windows, and `net10.0` (for unit test projects and other .NET MAUI backends)
 
 ## 📦 Install
 ```bash
